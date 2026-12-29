@@ -1,0 +1,14 @@
+{
+  "name": "putonghua-batch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "普通话易错字批量跟读测评（Node 零依赖后端）",
+  "type": "module",
+  "scripts": {
+    "start": "node server/main.mjs",
+    "test": "node --test server/__tests__/judge.test.mjs server/__tests__/core.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
