@@ -1,0 +1,18 @@
+{
+  "host": "127.0.0.1",
+  "port": 8787,
+  "ise": {
+    "appid": "",
+    "apiKey": "",
+    "apiSecret": "",
+    "url": "wss://ise-api.xfyun.cn/v2/open-ise"
+  },
+  "thresholds": {
+    "good": 80,
+    "bad": 60,
+    "polyGood": 65,
+    "segTolerance": 85
+  },
+  "annotatePoly": true,
+  "keepAudio": false
+}
