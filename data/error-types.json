@@ -1,0 +1,8 @@
+{
+  "平翘舌":   { "initials": ["zh", "ch", "sh"] },
+  "前后鼻音": { "finals": ["an", "ang", "en", "eng", "in", "ing", "uen", "ueng"] },
+  "n/l":     { "initials": ["n", "l"] },
+  "声调错误": { "perr": [2, 3] },
+  "轻声":    { "tones": [5] },
+  "儿化":    { "erHua": true }
+}
